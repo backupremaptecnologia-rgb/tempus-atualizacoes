@@ -3,12 +3,12 @@
  "dados": {
   "versao": 1,
   "id": "TMP-BE2N-R7RQ-K3FE",
-  "emitida": "2026-12-08T12:23:18",
+  "emitida": "2026-12-08T12:24:07",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
   "modulos": [
-   "download_nfse"
+   "*"
   ],
   "carencia_dias": 3,
   "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-BE2N-R7RQ-K3FE.lic",
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "HOxpz9oU0uo6nm3qlptGhioToY8a+6nFYoEQwAFYCom/ObRsq+lkFj894fQE9HQVhVLXZ3Bq32aUCmJHqwsFDg=="
+ "assinatura": "5tzqx5FOr4YyrOYrVNCq6zt410pYEV+E9zdzSH9eF8c9TL1tLSLafHUcrx2NwxRyPfE/k3Cz+NxpipJU6vLqDQ=="
 }
