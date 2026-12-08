@@ -3,10 +3,10 @@
  "dados": {
   "versao": 1,
   "id": "TMP-3BFM-6YZP-EZAU",
-  "emitida": "2026-12-08T18:16:21",
+  "emitida": "2026-12-08T18:23:07",
   "valida_ate": "2030-12-31",
-  "situacao": "SUSPENSA",
-  "motivo": "Licença cancelada. Fale com o fornecedor do Tempus.",
+  "situacao": "ATIVA",
+  "motivo": "",
   "modulos": [
    "*"
   ],
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "E89iP5dPsMYc9z6WvHVJMtXWDaMrcHp1u00/rWqFAOeuhr6iv1ucaO24rvmfazNY9E59Yh7PvEexYKMPlnxsBQ=="
+ "assinatura": "woOpBT5X+GfMJ/A+5qVbW1445zG6eBPLtmN6Ci+9Rlj+WMNJiZFCoIJD6a9tFSWolJVoerHzU3kHVN49ffK4Dw=="
 }
