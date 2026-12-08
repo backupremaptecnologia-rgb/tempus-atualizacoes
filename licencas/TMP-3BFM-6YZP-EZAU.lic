@@ -3,12 +3,12 @@
  "dados": {
   "versao": 1,
   "id": "TMP-3BFM-6YZP-EZAU",
-  "emitida": "2026-12-08T12:19:09",
+  "emitida": "2026-12-08T12:19:44",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
   "modulos": [
-   "*"
+   "destda"
   ],
   "carencia_dias": 5,
   "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-3BFM-6YZP-EZAU.lic",
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "yofVQPONnJnZC85Futtp6RBu4nl72m/Vy//5m+PPz3dtef64A/zyHOVJRic6y9iL0zO55q3vgVxTLbMXpc20DQ=="
+ "assinatura": "Zws113u3uC9GbidnPt1fbuI0Pqodq3w58EJsY7vwmiUN26KVXSn7vUXiFnE28YNzWjNQg8k6zkzS4B1EDFRqAA=="
 }
