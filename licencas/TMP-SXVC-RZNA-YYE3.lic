@@ -1,0 +1,17 @@
+{
+ "formato": "tempus-licenca",
+ "dados": {
+  "versao": 1,
+  "id": "TMP-SXVC-RZNA-YYE3",
+  "emitida": "2026-12-08T18:37:05",
+  "valida_ate": "2027-06-08",
+  "situacao": "ATIVA",
+  "motivo": "",
+  "modulos": [
+   "*"
+  ],
+  "carencia_dias": 5,
+  "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-SXVC-RZNA-YYE3.lic"
+ },
+ "assinatura": "SlnR1P0fLqYaHqGyIDDzO8SimWSoHapMfcMQKYp5viQRtzzk0zLhJNbGJNwoQ8VLkXdVG2sRH5Gfq/2aVivZDA=="
+}
