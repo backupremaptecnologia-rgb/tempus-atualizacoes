@@ -3,10 +3,10 @@
  "dados": {
   "versao": 1,
   "id": "TMP-3BFM-6YZP-EZAU",
-  "emitida": "2026-12-08T07:27:46",
+  "emitida": "2026-12-08T12:14:56",
   "valida_ate": "2030-12-31",
-  "situacao": "ATIVA",
-  "motivo": "",
+  "situacao": "SUSPENSA",
+  "motivo": "Mensalidade em atraso. Fale com o fornecedor.",
   "modulos": [
    "*"
   ],
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "k6paz9RCROoErHozE4iqbF/ZEzgTdBIGGDGB8wZGmEDYFR81UM8KmNV5rG6dSlbKn9JKwzPr9Y9Pvv1HTrCrAw=="
+ "assinatura": "WbBWe8DGw5EgROsAa+JmE6ExQ/WLrzcofTmo/kNty2cg8DqKCxSBevRQM9MSJBoscHGi9rBjUURycc/slb0gCQ=="
 }
