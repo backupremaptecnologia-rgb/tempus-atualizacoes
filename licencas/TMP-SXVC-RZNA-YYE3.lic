@@ -3,15 +3,16 @@
  "dados": {
   "versao": 1,
   "id": "TMP-SXVC-RZNA-YYE3",
-  "emitida": "2026-12-08T18:43:07",
+  "emitida": "2026-12-08T18:50:53",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
   "modulos": [
-   "*"
+   "download_nfse",
+   "conciliacao"
   ],
   "carencia_dias": 5,
   "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-SXVC-RZNA-YYE3.lic"
  },
- "assinatura": "hic15oAG/haO0OzqbVqAd1x7OvEY9wRLhkOV3ZGCk6AAzLoiBcwz2T1sjt0Z+6rUf17gK10RVtkaw7DzXU1bDg=="
+ "assinatura": "BbltLCochoafnn/IApiawH4c5J+DHsP9mEellPcKJulAAmXkLjQt+pnUoCu7uJsUU5sRKmoXlAw2UUKys6hUDA=="
 }
