@@ -1,0 +1,18 @@
+{
+ "formato": "tempus-licenca",
+ "dados": {
+  "versao": 1,
+  "id": "TMP-8BEE-2UVM-MCJ9",
+  "emitida": "2026-12-08T12:22:59",
+  "valida_ate": "2030-12-31",
+  "situacao": "ATIVA",
+  "motivo": "",
+  "modulos": [
+   "*"
+  ],
+  "carencia_dias": 2,
+  "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-8BEE-2UVM-MCJ9.lic",
+  "escritorio": "8e475284a32b5bb0fde137683f7399a541a583be4f9a585d5c0efa5bb3e2c738"
+ },
+ "assinatura": "+QfVJhSzAZMhX32riZ5jgh4Y6HSNZdLuR7uCdoMsb2oqHi+f3G9vuPoXNkhK8qedpHypMtB+NOvcmT0HlDS3Ag=="
+}
