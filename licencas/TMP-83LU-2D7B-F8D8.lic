@@ -3,7 +3,7 @@
  "dados": {
   "versao": 1,
   "id": "TMP-83LU-2D7B-F8D8",
-  "emitida": "2026-11-25T14:42:01",
+  "emitida": "2026-12-08T13:08:26",
   "valida_ate": "2026-12-25",
   "situacao": "ATIVA",
   "motivo": "",
@@ -11,7 +11,7 @@
    "consulta_empresas",
    "rpa"
   ],
-  "carencia_dias": 3,
+  "carencia_dias": 2,
   "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-83LU-2D7B-F8D8.lic",
   "escritorio": "9063efbeb51dd1cf8a52fe411cc883c44cb7bfeb8c33ca564942715623518794",
   "faixas": {
@@ -28,5 +28,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "Y0SmlZZyP4lLSRvXJZC8TFmSQG+RvZEGxLp0UCjEnnDkcCg0F8ndO9UYgiZggi5Aw6UprCXeVx5icdO9jrb/Cg=="
+ "assinatura": "u6TBPilr635x4tC8NsuZtm08d7mo9QOj6EjAjms/08GyEf96D9wAEX1dQxFzi8BmSQUOuUnKIPUOqdNiFOY5AQ=="
 }
