@@ -3,7 +3,7 @@
  "dados": {
   "versao": 1,
   "id": "TMP-3BFM-6YZP-EZAU",
-  "emitida": "2026-12-08T07:26:25",
+  "emitida": "2026-12-08T07:26:49",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "ffJTjtjmSSGotjTPXDHmKTtiUw0Krg01obgh+FfvGex28CVAP8A90+CcC/FaL0+0K7uMHN6J/dKHG3EFt3FzBA=="
+ "assinatura": "Hdglnj+mAfW3r4nSdUgkKaZ5qDfNfpRQLWtMEARPj2qv4WoMNUfdYu4It0maA5kcHMgG7SevWplYiQ44jDODBQ=="
 }
