@@ -1,0 +1,18 @@
+{
+ "formato": "tempus-licenca",
+ "dados": {
+  "versao": 1,
+  "id": "TMP-GU2G-85M8-4ZQP",
+  "emitida": "2026-12-08T21:59:32",
+  "valida_ate": "2027-01-08",
+  "situacao": "ATIVA",
+  "motivo": "",
+  "modulos": [
+   "*"
+  ],
+  "carencia_dias": 5,
+  "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-GU2G-85M8-4ZQP.lic",
+  "escritorio": "149903bd5b582a445be9e4b64ab125c0c7e9d7d2f15b86ded7115c20d74976ba"
+ },
+ "assinatura": "mLg7rxgoMmcVKCs4sLLouLtu74iV2S8tEksW+kpN9uVbmMHDpwPr6SE+0z2rv/6+0k58ii2U/fyI+wpZw1GuCw=="
+}
