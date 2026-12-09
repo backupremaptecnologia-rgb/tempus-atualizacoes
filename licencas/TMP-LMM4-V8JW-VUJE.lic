@@ -3,7 +3,7 @@
  "dados": {
   "versao": 1,
   "id": "TMP-LMM4-V8JW-VUJE",
-  "emitida": "2026-11-25T18:18:48",
+  "emitida": "2026-12-08T21:56:21",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
@@ -12,7 +12,7 @@
   ],
   "carencia_dias": 5,
   "url": "https://raw.githubusercontent.com/backupremaptecnologia-rgb/tempus-atualizacoes/main/licencas/TMP-LMM4-V8JW-VUJE.lic",
-  "escritorio": "a2b0e745164c31bf476e5b5e51d8f5419865d5b6b4e5b17111d5c8a16c988bbf",
+  "escritorio": "d3899851730c99cff4e2553277a5e9670926295dd30092015c0e560c8aeba8c0",
   "cobranca": {
    "valor": "0.00",
    "vencimento_dia": 5,
@@ -21,5 +21,5 @@
    "cidade": "NOVA SERRANA"
   }
  },
- "assinatura": "CvLaPF+6ZuFoxVmXH29CoxOKzjVVU90ESGqD9YT6SQosCB7AQDP6+X2dYHT2olG8sub+PuE/ubx1TSUPrH/CBg=="
+ "assinatura": "q3K98LmBSPeDuTJYOIPCXbOzUVXk1PPgY4e/hVFxMadXE4S1XLIlJQKGAjBSQSiW2rdb1w571312Drvyt/pDBw=="
 }
