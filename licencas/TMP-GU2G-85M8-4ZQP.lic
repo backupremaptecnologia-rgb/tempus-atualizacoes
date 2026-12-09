@@ -3,8 +3,8 @@
  "dados": {
   "versao": 1,
   "id": "TMP-GU2G-85M8-4ZQP",
-  "emitida": "2026-12-08T22:03:04",
-  "valida_ate": "2029-12-31",
+  "emitida": "2026-12-08T22:03:23",
+  "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
   "modulos": [
@@ -17,5 +17,5 @@
    "0c1541ab128e8388964b541b86f53153265b658a2988c97768b70703a4e79947"
   ]
  },
- "assinatura": "M/Tln2UjixThIjGmSU9Pj6rywCCxA1CnWz2mfZ1QmIBsvTlTnfKnw0pyjzqSLFW+2bidsSPZyYOt6kTwlv2YDw=="
+ "assinatura": "Rtm1uBfRzvQDsN3cn9WgGUN16gbJtAJd+wGPAOkkzKWBJY8HekxKzjwoDxSaUjCohxL4Pp8rO5LrBBRnPTOQAQ=="
 }
