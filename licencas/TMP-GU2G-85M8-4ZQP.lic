@@ -3,7 +3,7 @@
  "dados": {
   "versao": 1,
   "id": "TMP-GU2G-85M8-4ZQP",
-  "emitida": "2026-12-08T22:03:23",
+  "emitida": "2026-12-08T22:35:34",
   "valida_ate": "2030-12-31",
   "situacao": "ATIVA",
   "motivo": "",
@@ -15,7 +15,14 @@
   "escritorio": "149903bd5b582a445be9e4b64ab125c0c7e9d7d2f15b86ded7115c20d74976ba",
   "servidores": [
    "0c1541ab128e8388964b541b86f53153265b658a2988c97768b70703a4e79947"
-  ]
+  ],
+  "cobranca": {
+   "valor": "100.00",
+   "vencimento_dia": 10,
+   "pix_chave": "55447708000187",
+   "recebedor": "JEAN LUCAS GONTIJO FERREIRA",
+   "cidade": "NOVA SERRANA"
+  }
  },
- "assinatura": "Rtm1uBfRzvQDsN3cn9WgGUN16gbJtAJd+wGPAOkkzKWBJY8HekxKzjwoDxSaUjCohxL4Pp8rO5LrBBRnPTOQAQ=="
+ "assinatura": "2fQubh9npt2EUKJZvjCbNVO8Elm5vyu2vM8eIRzSbaaLjW73M2s2SPeOYRfpY1C/N9kKpYW7MYk4J+vNhaJbAw=="
 }
